@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="947d7192-879a-419e-9e3f-40b2ba40ef22" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="2wUdB0tlRdU9zcuXhbSPmDERnxL" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Node.js.01-count-all-digits.js.executor": "Run",
+    "Node.js.01_Count_Digits.js.executor": "Run",
+    "Node.js.01_Counting_freq_of_arr_elements.js.executor": "Run",
+    "Node.js.01_Largest_Element_in_array.js.executor": "Run",
+    "Node.js.01_Merge_sort.js.executor": "Run",
+    "Node.js.01_Print_number_till_N.js.executor": "Debug",
+    "Node.js.01_Selection_Sort.js.executor": "Run",
+    "Node.js.01_Two_Sum_LC.js.executor": "Run",
+    "Node.js.02_Bubble_sort.js.executor": "Run",
+    "Node.js.02_Print_name_N_times.js.executor": "Run",
+    "Node.js.02_Reverse_Number.js.executor": "Run",
+    "Node.js.02_Sort_Array_of_0_1_2_LC.js.executor": "Run",
+    "Node.js.02_find_highest_lowest_freq_element.js.executor": "Run",
+    "Node.js.02_find_sec_largest_and_sec_smallest.js.executor": "Run",
+    "Node.js.02_recursive_bubble_sort.js.executor": "Run",
+    "Node.js.03_Insertion_sort.js.executor": "Run",
+    "Node.js.03_Print_number_1_to_N.js.executor": "Run",
+    "Node.js.03_check_if_array_sorted.js.executor": "Run",
+    "Node.js.03_check_palindrome.js.executor": "Run",
+    "Node.js.03_find_Majority_Element_LC.js.executor": "Run",
+    "Node.js.03_recursive_insertion_sort.js.executor": "Run",
+    "Node.js.04_GCD_of_two_numbers.js.executor": "Run",
+    "Node.js.04_Print_number_N_to_1.js.executor": "Run",
+    "Node.js.04_Quick_Sort.js.executor": "Run",
+    "Node.js.04_remove_duplicate.js.executor": "Run",
+    "Node.js.05_check_for_Armstrong_number.js.executor": "Run",
+    "Node.js.05_left_rotate_array_by_one.js.executor": "Run",
+    "Node.js.05_print _sum_of_N_numbers.js.executor": "Run",
+    "Node.js.06_buy_sell_stock_LC.js.executor": "Run",
+    "Node.js.06_factorial_of_N.js.executor": "Run",
+    "Node.js.06_print_all_Divisors.js.executor": "Run",
+    "Node.js.06_rotate_array_by_D_either_left_right.js.executor": "Run",
+    "Node.js.07_Reverse_array.js.executor": "Run",
+    "Node.js.07_check_prime.js.executor": "Run",
+    "Node.js.07_move_zeros_to_end_LC.js.executor": "Run",
+    "Node.js.08_Linear_search.js.executor": "Run",
+    "Node.js.08_check_Palindrome_string.js.executor": "Run",
+    "Node.js.09_fibonacci.js.executor": "Run",
+    "Node.js.09_find_Union.js.executor": "Run",
+    "Node.js.10_missing_number.js.executor": "Run",
+    "Node.js.11_max_consicutive_ones_LC.js.executor": "Run",
+    "Node.js.12_single_number_LC.js.executor": "Run",
+    "Node.js.13_largest_SubArray.js.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "D:/CODE/Striver A2Z DSA sheet",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\CODE\Striver A2Z DSA sheet\Step-2 Learn important sorting techniques\Lec-1 Sorting-I" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-09060db00ec0-JavaScript-WS-251.29188.39" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="947d7192-879a-419e-9e3f-40b2ba40ef22" name="Changes" comment="" />
+      <created>1746099946599</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1746099946599</updated>
+      <workItem from="1746099947721" duration="4463000" />
+      <workItem from="1746146470558" duration="11830000" />
+      <workItem from="1746494801654" duration="6050000" />
+      <workItem from="1746532021555" duration="11000" />
+      <workItem from="1746586929209" duration="6236000" />
+      <workItem from="1746709482102" duration="341000" />
+      <workItem from="1746750894541" duration="35000" />
+      <workItem from="1746777444600" duration="4726000" />
+      <workItem from="1746794079281" duration="665000" />
+      <workItem from="1746798549969" duration="63000" />
+      <workItem from="1746837181331" duration="262000" />
+      <workItem from="1746838778475" duration="3859000" />
+      <workItem from="1747008159106" duration="10508000" />
+      <workItem from="1747033380785" duration="18000" />
+      <workItem from="1747050493078" duration="1310000" />
+      <workItem from="1747395344263" duration="1836000" />
+      <workItem from="1747450484972" duration="1193000" />
+      <workItem from="1747536563337" duration="611000" />
+      <workItem from="1747742761965" duration="2350000" />
+      <workItem from="1747745154454" duration="12000" />
+      <workItem from="1748086998548" duration="3808000" />
+      <workItem from="1748133161856" duration="53000" />
+      <workItem from="1748264936425" duration="1571000" />
+      <workItem from="1748304292282" duration="90000" />
+      <workItem from="1748314152636" duration="1627000" />
+      <workItem from="1748346889090" duration="3020000" />
+      <workItem from="1748479373761" duration="73000" />
+      <workItem from="1748693221076" duration="1552000" />
+      <workItem from="1748696065322" duration="17000" />
+      <workItem from="1749178119852" duration="2536000" />
+      <workItem from="1758455665271" duration="60000" />
+      <workItem from="1796364166282" duration="4375000" />
+      <workItem from="1796450555273" duration="391000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

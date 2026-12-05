@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="947d7192-879a-419e-9e3f-40b2ba40ef22" name="Changes" comment="" />
+    <list default="true" id="947d7192-879a-419e-9e3f-40b2ba40ef22" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-Beginner-problem/01 - Basic maths/02- Count-odd-digits.js" beforeDir="false" afterPath="$PROJECT_DIR$/01-Beginner-problem/01 - Basic maths/02- Count-odd-digits.js" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -42,6 +45,7 @@
     "Node.js.01_Print_number_till_N.js.executor": "Debug",
     "Node.js.01_Selection_Sort.js.executor": "Run",
     "Node.js.01_Two_Sum_LC.js.executor": "Run",
+    "Node.js.02- Count-odd-digits.js.executor": "Debug",
     "Node.js.02_Bubble_sort.js.executor": "Run",
     "Node.js.02_Print_name_N_times.js.executor": "Run",
     "Node.js.02_Reverse_Number.js.executor": "Run",
@@ -142,7 +146,7 @@
       <workItem from="1749178119852" duration="2536000" />
       <workItem from="1758455665271" duration="60000" />
       <workItem from="1796364166282" duration="4375000" />
-      <workItem from="1796450555273" duration="391000" />
+      <workItem from="1796450555273" duration="1500000" />
     </task>
     <servers />
   </component>

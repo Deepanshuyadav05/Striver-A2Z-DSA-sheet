@@ -6,7 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="947d7192-879a-419e-9e3f-40b2ba40ef22" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/01-Beginner-problem/01 - Basic maths/02- Count-odd-digits.js" beforeDir="false" afterPath="$PROJECT_DIR$/01-Beginner-problem/01 - Basic maths/02- Count-odd-digits.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -45,7 +44,7 @@
     "Node.js.01_Print_number_till_N.js.executor": "Debug",
     "Node.js.01_Selection_Sort.js.executor": "Run",
     "Node.js.01_Two_Sum_LC.js.executor": "Run",
-    "Node.js.02- Count-odd-digits.js.executor": "Debug",
+    "Node.js.02- Count-odd-digits.js.executor": "Run",
     "Node.js.02_Bubble_sort.js.executor": "Run",
     "Node.js.02_Print_name_N_times.js.executor": "Run",
     "Node.js.02_Reverse_Number.js.executor": "Run",
@@ -53,6 +52,7 @@
     "Node.js.02_find_highest_lowest_freq_element.js.executor": "Run",
     "Node.js.02_find_sec_largest_and_sec_smallest.js.executor": "Run",
     "Node.js.02_recursive_bubble_sort.js.executor": "Run",
+    "Node.js.03-reverse-signed-integer.js.executor": "Run",
     "Node.js.03_Insertion_sort.js.executor": "Run",
     "Node.js.03_Print_number_1_to_N.js.executor": "Run",
     "Node.js.03_check_if_array_sorted.js.executor": "Run",
@@ -146,7 +146,7 @@
       <workItem from="1749178119852" duration="2536000" />
       <workItem from="1758455665271" duration="60000" />
       <workItem from="1796364166282" duration="4375000" />
-      <workItem from="1796450555273" duration="1500000" />
+      <workItem from="1796450555273" duration="4224000" />
     </task>
     <servers />
   </component>

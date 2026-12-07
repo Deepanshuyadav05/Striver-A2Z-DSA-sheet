@@ -5,8 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="947d7192-879a-419e-9e3f-40b2ba40ef22" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/01-Beginner-problem/01 - Basic maths/03-reverse-signed-integer-LC.js" beforeDir="false" afterPath="$PROJECT_DIR$/01-Beginner-problem/01 - Basic maths/03-reverse-signed-integer-LC.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/01-Beginner-problem/01 - Basic maths/04-palindrome-number-LC.js" beforeDir="false" afterPath="$PROJECT_DIR$/01-Beginner-problem/01 - Basic maths/04-palindrome-number-LC.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -69,6 +68,7 @@
     "Node.js.05_check_for_Armstrong_number.js.executor": "Run",
     "Node.js.05_left_rotate_array_by_one.js.executor": "Run",
     "Node.js.05_print _sum_of_N_numbers.js.executor": "Run",
+    "Node.js.06-factorial.js.executor": "Run",
     "Node.js.06_buy_sell_stock_LC.js.executor": "Run",
     "Node.js.06_factorial_of_N.js.executor": "Run",
     "Node.js.06_print_all_Divisors.js.executor": "Run",
@@ -150,7 +150,7 @@
       <workItem from="1758455665271" duration="60000" />
       <workItem from="1796364166282" duration="4375000" />
       <workItem from="1796450555273" duration="4224000" />
-      <workItem from="1796622725425" duration="860000" />
+      <workItem from="1796622725425" duration="1510000" />
     </task>
     <servers />
   </component>

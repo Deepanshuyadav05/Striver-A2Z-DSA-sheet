@@ -10,4 +10,4 @@ function countAllDigits(number) {
     }
     return digits;
 }
-console.log(countAllDigits(0));
+console.log(countAllDigits(123));

@@ -6,6 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="947d7192-879a-419e-9e3f-40b2ba40ef22" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-Beginner-problem/01 - Basic maths/01-count-all-digits.js" beforeDir="false" afterPath="$PROJECT_DIR$/01-Beginner-problem/01 - Basic maths/01-count-all-digits.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -80,8 +81,10 @@
     "Node.js.08-perfect-num-LC.js.executor": "Run",
     "Node.js.08_Linear_search.js.executor": "Run",
     "Node.js.08_check_Palindrome_string.js.executor": "Run",
+    "Node.js.09-check-prime-num.js.executor": "Run",
     "Node.js.09_fibonacci.js.executor": "Run",
     "Node.js.09_find_Union.js.executor": "Run",
+    "Node.js.10-count-prime-tillN-LC.js.executor": "Run",
     "Node.js.10_missing_number.js.executor": "Run",
     "Node.js.11_max_consicutive_ones_LC.js.executor": "Run",
     "Node.js.12_single_number_LC.js.executor": "Run",
@@ -153,7 +156,7 @@
       <workItem from="1796364166282" duration="4375000" />
       <workItem from="1796450555273" duration="4224000" />
       <workItem from="1796622725425" duration="4904000" />
-      <workItem from="1796708893134" duration="1073000" />
+      <workItem from="1796708893134" duration="8658000" />
     </task>
     <servers />
   </component>

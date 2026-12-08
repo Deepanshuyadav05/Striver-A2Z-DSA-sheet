@@ -73,6 +73,7 @@
     "Node.js.06_factorial_of_N.js.executor": "Run",
     "Node.js.06_print_all_Divisors.js.executor": "Run",
     "Node.js.06_rotate_array_by_D_either_left_right.js.executor": "Run",
+    "Node.js.07-check-armStrong-LC.js.executor": "Run",
     "Node.js.07_Reverse_array.js.executor": "Run",
     "Node.js.07_check_prime.js.executor": "Run",
     "Node.js.07_move_zeros_to_end_LC.js.executor": "Run",
@@ -150,7 +151,7 @@
       <workItem from="1758455665271" duration="60000" />
       <workItem from="1796364166282" duration="4375000" />
       <workItem from="1796450555273" duration="4224000" />
-      <workItem from="1796622725425" duration="1510000" />
+      <workItem from="1796622725425" duration="4904000" />
     </task>
     <servers />
   </component>

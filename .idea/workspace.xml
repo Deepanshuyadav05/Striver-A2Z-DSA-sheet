@@ -77,6 +77,7 @@
     "Node.js.07_Reverse_array.js.executor": "Run",
     "Node.js.07_check_prime.js.executor": "Run",
     "Node.js.07_move_zeros_to_end_LC.js.executor": "Run",
+    "Node.js.08-perfect-num-LC.js.executor": "Run",
     "Node.js.08_Linear_search.js.executor": "Run",
     "Node.js.08_check_Palindrome_string.js.executor": "Run",
     "Node.js.09_fibonacci.js.executor": "Run",
@@ -152,6 +153,7 @@
       <workItem from="1796364166282" duration="4375000" />
       <workItem from="1796450555273" duration="4224000" />
       <workItem from="1796622725425" duration="4904000" />
+      <workItem from="1796708893134" duration="739000" />
     </task>
     <servers />
   </component>

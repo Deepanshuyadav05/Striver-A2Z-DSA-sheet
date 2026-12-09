@@ -89,6 +89,7 @@
     "Node.js.11_max_consicutive_ones_LC.js.executor": "Run",
     "Node.js.12-LCM-of-two.js.executor": "Run",
     "Node.js.12_single_number_LC.js.executor": "Run",
+    "Node.js.13-find-all-divisor.js.executor": "Run",
     "Node.js.13_largest_SubArray.js.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
@@ -159,7 +160,7 @@
       <workItem from="1796622725425" duration="4904000" />
       <workItem from="1796708893134" duration="9042000" />
       <workItem from="1796780744345" duration="13000" />
-      <workItem from="1796798414219" duration="3539000" />
+      <workItem from="1796798414219" duration="5271000" />
     </task>
     <servers />
   </component>
